@@ -1,0 +1,32 @@
+# Core RAG + LLM dependencies
+langchain
+langchain-text-splitters
+langchain-community
+langchain-google-genai
+google-generativeai
+langchain-huggingface
+huggingface_hub
+pydantic
+
+# Embeddings & vector DB
+chromadb
+sentence-transformers
+transformers
+torch
+
+# Parsing + text processing
+unstructured[all-docs] # Using [all-docs] is simpler now
+pypdf
+beautifulsoup4
+requests
+tqdm
+lark
+
+# Utilities
+gitpython
+python-dotenv
+nbformat
+nbconvert
+
+# Frontend
+streamlit
